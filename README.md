@@ -1,0 +1,2 @@
+# servidor
+servidorzao do mine
